@@ -11,14 +11,14 @@
 ***
 
 # 1: Game Overview
-+ **Title:** **PLACE HERE LATER**
++ **Title:** A Timely Demise
 + **Platform:** PC
 + **Rating:** E10+ (ESRB)
 + **Target Market:** Puzzle game and platformer game Market, age ranging from 12 to 25.
 
 ## High Concept
-**PUT HERE**
-> PUT HERE
+ A Timely Demise is a Puzzle Platformer where failure only leads to success.
+> Your worst enemy is yourself in A Timely Demise
 
 ***
 
@@ -29,7 +29,7 @@
 * IDEA 2: You have to use your corpses to escape.
 
 ## Unique Selling Points
-
+- Your Previous runs are recorded
 
 ***
 
@@ -42,7 +42,7 @@ The main objective of this escape game is to escape this facility.
 
 
 ## Game’s Setting
-The game takes place in a laboratory.
+A Timely Demise takes place in a laboratory.
 
 ## Player’s Role
 The player will take on the role of Subject 23.
