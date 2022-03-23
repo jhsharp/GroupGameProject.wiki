@@ -29,7 +29,7 @@
 * IDEA 2: You have to use your corpses to escape.
 
 ## Unique Selling Points
-- Your Previous runs are recorded and create interactable bodies in future runs
+- Your previous runs are recorded and create interactable bodies in future runs
 
 ***
 
