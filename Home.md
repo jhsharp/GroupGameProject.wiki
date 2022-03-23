@@ -1,3 +1,6 @@
 Welcome to the GroupGameProject wiki!
 
-Here's this
+## Member Roles
+Ava Fritts: 
+Jacob Sharp: 
+Roy Zhang: 
