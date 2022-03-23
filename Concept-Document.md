@@ -29,12 +29,12 @@
 * IDEA 2: You have to use your corpses to escape.
 
 ## Unique Selling Points
-- Your Previous runs are recorded
+- Your Previous runs are recorded and create interactable bodies in future runs
 
 ***
 
 # 3: Game Objectives
-The main objective of this escape game is to escape this facility.
+The main objective of this escape game is to escape this facility.  This is accomplished by making consecutive runs through the level and using previous bodies to assist in reaching new areas.
 
 ***
 
@@ -42,7 +42,7 @@ The main objective of this escape game is to escape this facility.
 
 
 ## Game’s Setting
-A Timely Demise takes place in a laboratory.
+A Timely Demise takes place in a laboratory.  The laboratory has cloning/time-travelling machines the player can use.
 
 ## Player’s Role
-The player will take on the role of Subject 23.
+The player will take on the role of Subject 23.  Subject 23 wants to escape the lab and uses the lab's cloning devices to proceed.
