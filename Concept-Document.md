@@ -7,7 +7,7 @@
 4. [Premise](#4:-The-Premise)
    1. [Game's Setting](#Game's-Setting)
    2. [Player’s Role](#Player’s-Role)
-5. [Premise](#5:-Platform-Requirements)
+5. [Platform Requirements](#5:-Platform-Requirements)
 
 ***
 
