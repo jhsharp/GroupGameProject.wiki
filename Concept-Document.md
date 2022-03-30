@@ -26,7 +26,7 @@
 
 * IDEA 1: You have to clone yourself to escape, making yourself a friend and an obstacle.
 
-* IDEA 2: You have to use your corpses to escape.
+* IDEA 2: You have to use your corpses to escape (corpses remain and acts as "boxes").
 
 ## Unique Selling Points
 - Your previous runs are recorded and create interactable bodies in future runs
