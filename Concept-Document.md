@@ -30,6 +30,8 @@
 
 ## Unique Selling Points
 - Your previous runs are recorded and create interactable bodies in future runs
+- A sci-fi atmosphere and art style to match the game mechanics
+- Clever level design that forces the player to think ahead
 
 ***
 
