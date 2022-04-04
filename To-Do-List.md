@@ -5,8 +5,13 @@
 * [UI](#UI)
 
 ## Scripts
-- [] 
-
+- [ ] Player movement
+- [ ] Record player actions
+- [ ] Box physics
+- [ ] Lever mechanics
+- [ ] Key/door scripts
+- [ ] Level transitions
+- [ ] Game manager
 
 ## Art Assets
 
