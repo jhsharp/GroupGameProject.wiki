@@ -12,13 +12,13 @@
 - [ ] Key/door scripts
 - [ ] Level transitions
 - [ ] Game manager
+- [ ] Death counter
+- [ ] Level timer
 
 ## Art Assets
 
 
-
 ## Level Design
-
 
 
 ## UI
