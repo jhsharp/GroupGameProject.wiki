@@ -25,9 +25,9 @@
 
 # 2: Features
 
-* IDEA 1: You have to clone yourself to escape, making yourself a friend and an obstacle.
+* IDEA 1: You have to clone yourself to escape, making yourself a friend and an obstacle.  This forces the player to carefully plan ahead with each and every action.
 
-* IDEA 2: You have to use your corpses to escape (corpses remain and acts as "boxes").
+* ~~IDEA 2: You have to use your corpses to escape (corpses remain and acts as "boxes").~~
 
 ## Unique Selling Points
 - Your previous runs are recorded and create interactable bodies in future runs
@@ -43,6 +43,7 @@ The main objective of this escape game is to escape this facility.  This is acco
 
 # 4: The Premise
 
+The events of A Timely Demise occur in a future where cloning technology has been created and is undergoing testing in a lab.  The test subjects are treated poorly, and one day a subject decides to escape on their own.  However, the only hope they have of getting out is to use the cloning devices to their advantage...
 
 ## Game’s Setting
 A Timely Demise takes place in a laboratory.  The laboratory has cloning/time-travelling machines the player can use.   There are a series of trial chambers the player will have to navigate in order to move around the facility.
