@@ -7,6 +7,7 @@
 ## Scripts
 - [ ] Player movement
 - [ ] Record player actions
+   - [ ] Discern between valid and invalid runs (use cloning machine vs death/timeout)
 - [ ] Box physics
 - [ ] Lever mechanics
 - [ ] Key/door scripts
