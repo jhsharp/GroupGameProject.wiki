@@ -14,9 +14,12 @@
 - [ ] Game manager
 - [ ] Death counter
 - [ ] Level timer
+- [ ] Settings
 
 ## Art Assets
-
+- [ ] Player
+- [ ] 
+- [ ]
 
 ## Level Design
 
