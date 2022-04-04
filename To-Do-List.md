@@ -9,6 +9,7 @@
 - [ ] Record player actions
    - [ ] Discern between valid and invalid runs (use cloning machine vs death/timeout)
 - [ ] Box physics
+- [ ] Button mechanics
 - [ ] Lever mechanics
 - [ ] Key/door scripts
 - [ ] Level transitions
@@ -19,10 +20,25 @@
 
 ## Art Assets
 - [ ] Player
-- [ ] 
-- [ ]
+- [ ] Cloning machine
+- [ ] Boxes
+- [ ] Buttons
+- [ ] Levers
+- [ ] Keys
+- [ ] Locks
+- [ ] Walls
+- [ ] Background
+- [ ] Menu Art?
 
 ## Level Design
-
+- [ ] Tutorial for clone mechanics
+- [ ] Tutorial for boxes/buttons
+- [ ] Tutorial for levers
+- [ ] Tutorial for keys/locks
+- [ ] Additional levels
 
 ## UI
+- [ ] Menu
+- [ ] Credits
+- [ ] Tutorial/Level Text
+- [ ] In-Level HUD (death counter, timer, etc)
