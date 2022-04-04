@@ -5,7 +5,7 @@
 * [UI](#UI)
 
 ## Scripts
-- [ ] 
+- [] 
 
 
 ## Art Assets
