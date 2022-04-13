@@ -19,13 +19,13 @@
 - [ ] Settings
 
 ## Art Assets
-- [ ] Player
+- [ ] Player (Ava)
 - [ ] Cloning machine
 - [ ] Boxes
-- [ ] Buttons
+- [ ] Buttons (Ava)
 - [ ] Levers
-- [ ] Keys
-- [ ] Locks
+- [ ] Keys (Ava)
+- [ ] Locks (Ava)
 - [ ] Walls
 - [ ] Background
 - [ ] Menu Art?
