@@ -33,7 +33,7 @@
 ## Level Design
 - [ ] Tutorial for clone mechanics
 - [ ] Tutorial for boxes/buttons
-- [ ] Tutorial for levers
+- [ ] Tutorial for levels
 - [ ] Tutorial for keys/locks
 - [ ] Additional levels
 
