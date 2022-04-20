@@ -6,32 +6,29 @@
 This is a list of all the assets, scripts, and external libraries used in the game.
 
 ## Scripts
+- [ ] Box.cs
+- [X] Button.cs
+- [X] Door.cs
+- [ ] Death counter
+- [ ] GameManager.cs
+  - [ ] Level timer
+  - [ ] Settings
+- [ ] Level transitions
+- [ ] Lever.cs
 - [ ] Player movement
 - [ ] Record player actions
-   - [ ] Discern between valid and invalid runs (use cloning machine vs death/timeout)
-- [ ] Box physics
-- [ ] Button mechanics
-- [ ] Lever mechanics
-- [ ] Key/door scripts
-- [ ] Level transitions
-- [ ] Game manager
-- [ ] Death counter
-- [ ] Level timer
-- [ ] Settings
 
 ## Art Assets
-- [ ] Player walking.jpg
-- [ ] Player jumping.jpg
-- [ ] Cloning machine.jpg
-- [ ] Boxes.jpg
-- [ ] Buttons
-- [ ] Levers
-- [ ] Key.jpg
-- [ ] Locks
-- [ ] Walls
-- [ ] Background
-- [ ] Menu Art?
-
+- [X] StickMan WalkingV1.png
+- [ ] StickMan JumpingV1.png
+- [ ] Cloning Machine.png
+- [ ] Box.png
+- [ ] Button.png
+- [ ] Lever.png
+- [ ] Key.png
+- [ ] Lock.png
+- [ ] Wall.png
+- [ ] Background.png
 
 ## UI
 - [ ] Menu
