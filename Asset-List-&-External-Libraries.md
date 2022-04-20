@@ -9,14 +9,14 @@ This is a list of all the assets, scripts, and external libraries used in the ga
 - [ ] Box.cs
 - [X] Button.cs
 - [X] Door.cs
-- [ ] Death counter
 - [ ] GameManager.cs
+  - [ ] Death counter
   - [ ] Level timer
+  - [ ] Level transitions
   - [ ] Settings
-- [ ] Level transitions
 - [ ] Lever.cs
-- [ ] Player movement
-- [ ] Record player actions
+- [ ] PlayerController.cs
+- [ ] TimeRecorder.cs
 
 ## Art Assets
 - [X] StickMan WalkingV1.png
@@ -25,7 +25,7 @@ This is a list of all the assets, scripts, and external libraries used in the ga
 - [ ] Box.png
 - [ ] Button.png
 - [ ] Lever.png
-- [ ] Key.png
+- [X] Key.png
 - [ ] Lock.png
 - [ ] Wall.png
 - [ ] Background.png
