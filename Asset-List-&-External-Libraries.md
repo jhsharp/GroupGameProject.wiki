@@ -14,9 +14,10 @@ This is a list of all the assets, scripts, and external libraries used in the ga
   - [ ] Level timer
   - [ ] Level transitions
   - [ ] Settings
-- [ ] Lever.cs
-- [ ] PlayerController.cs
-- [ ] TimeRecorder.cs
+- [ ] Key.cs
+- [X] Lever.cs
+- [X] PlayerController.cs
+- [X] TimeRecorder.cs
 
 ## Art Assets
 - [X] StickMan WalkingV1.png
@@ -24,7 +25,7 @@ This is a list of all the assets, scripts, and external libraries used in the ga
 - [ ] Cloning Machine.png
 - [ ] Box.png
 - [ ] Button.png
-- [ ] Lever.png
+- [X] Lever.png
 - [X] Key.png
 - [ ] Lock.png
 - [ ] Wall.png
