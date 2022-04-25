@@ -30,7 +30,7 @@ This is a list of all the assets, scripts, and external libraries used in the ga
 - [X] Background.png (Roy)
 - [X] Background Protype1.png (Ava)
 
-### Audio
+## Audio
 - [X] comp1.mp3 (Audio used for the game's intro) (Ava)
 - [X] Main Theme (Music used in-game) (Jacob)
 - [X] Sound Effects (Created in BFXR) (Jacob)
