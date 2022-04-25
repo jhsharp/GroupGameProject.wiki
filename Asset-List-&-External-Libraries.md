@@ -1,6 +1,7 @@
 # Table of Contents
 * [Scripts](#Scripts)
 * [Art Assets](#Art-Assets)
+* [Audio](#Audio)
 * [UI](#UI)
 
 This is a list of all the assets, scripts, and external libraries used in the game.
@@ -18,17 +19,19 @@ This is a list of all the assets, scripts, and external libraries used in the ga
 - [X] Lever.cs (Ava)
 - [X] PlayerController.cs (Jacob)
 - [X] TimeRecorder.cs (Jacob)
+- [X] CloningMachine.cs (Jacob)
+- [X] Goal.cs (Roy)
 
 ## Art Assets
-- [X] StickMan WalkingV1.png
-- [X] Lever.png
-- [X] Key.png
-- [X] PortalATD.png
-- [X] Background.png
-- [X] Background Protype1.png
+- [X] StickMan WalkingV1.png (Ava)
+- [X] Lever.png (Ava)
+- [X] Key.png (Ava)
+- [X] PortalATD.png (Ava/Roy)
+- [X] Background.png (Roy)
+- [X] Background Protype1.png (Ava)
 
 ### Audio
-- [X] comp1.mp3 (Audio used for the game's intro)
+- [X] comp1.mp3 (Audio used for the game's intro) (Ava)
 
 ## UI
 - [X] Menu
