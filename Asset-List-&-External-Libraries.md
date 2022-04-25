@@ -29,6 +29,9 @@ This is a list of all the assets, scripts, and external libraries used in the ga
 - [X] PortalATD.png (Ava/Roy)
 - [X] Background.png (Roy)
 - [X] Background Protype1.png (Ava)
+- [X] button.png (Roy)
+- [X] buttonback.png (Roy)
+- [X] Logo.png (Roy)
 
 ## Audio
 - [X] comp1.mp3 (Audio used for the game's intro) (Ava)
