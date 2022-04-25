@@ -49,7 +49,7 @@ This script lets the player move.
 
 Lead Developer: Jacob Sharp
 
-This script records the players actions for the clones
+This script records the players actions for the clones.
 
 ### Cloning Machine
 
