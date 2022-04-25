@@ -6,30 +6,28 @@
 This is a list of all the assets, scripts, and external libraries used in the game.
 
 ## Scripts
-- [ ] Box.cs
 - [X] Button.cs
 - [X] Door.cs
-- [ ] GameManager.cs
-  - [ ] Death counter
-  - [ ] Level timer
-  - [ ] Level transitions
-  - [ ] Settings
-- [ ] Key.cs
+- [X] GameManager.cs
+  - Reset counter
+  - Level timer
+  - Level transitions
+  - Settings
+- [X] Collectible.cs
 - [X] Lever.cs
 - [X] PlayerController.cs
 - [X] TimeRecorder.cs
 
 ## Art Assets
 - [X] StickMan WalkingV1.png
-- [ ] StickMan JumpingV1.png
-- [ ] Cloning Machine.png
-- [ ] Box.png
-- [ ] Button.png
 - [X] Lever.png
 - [X] Key.png
-- [ ] Lock.png
-- [ ] Wall.png
-- [ ] Background.png
+- [X] PortalATD.png
+- [X] Background.png
+- [X] Background Protype1.png
+
+### Audio
+- [X] comp1.mp3 (Audio used for the game's intro)
 
 ## UI
 - [ ] Menu
