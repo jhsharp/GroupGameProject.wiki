@@ -5,4 +5,4 @@ Ava Fritts: Art and Environmental Objects (Keys, Locks, Buttons, etc)
 
 Jacob Sharp: Player Controls and Recording Feature
 
-Roy Zhang: Level Design
+Roy Zhang: Level Design, UI
