@@ -1,8 +1,5 @@
 # Table of Contents
 * [Scripts](#Scripts)
-* [Art Assets](#Art-Assets)
-* [Level Design](#Level-Design)
-* [UI](#UI)
 
 ## Scripts
 
@@ -16,9 +13,11 @@ These scripts detail the door and how it moves when the corresponding button or 
 
 Game Manager:
 Lead Developer: Roy Zhang
+This script deals with the resets.
 
 Canvas Manager:
 Lead Developer: Roy Zhang
+This script gets info from the Game Manager to display for the viewer.
 
 Goal:
 Lead Developer: Roy Zhang
@@ -28,32 +27,14 @@ Collectible:
 Lead Developer: Ava Fritts
 This script details any hearts or keys collected by the player. It is currently unused.
 
+Player Controller
+Lead Developer: Jacob Sharp
+This script lets the player move
 
+Time Recorder
+Lead Developer: Jacob Sharp
+This script records the players actions for the clones
 
-- [ ] Player movement (Jacob)
-- [ ] Record player actions (Jacob)
-   - [ ] Discern between valid and invalid runs (use cloning machine vs death/timeout)
-- [ ] Key/door scripts (Ava)
-- [ ] Level transitions (Roy)
-- [ ] Game manager (Roy)
-- [ ] Reset counter (Roy)
-
-## Art Assets
-- [ ] Player (Ava)
-- [ ] Levers (Ava)
-- [ ] Keys (Ava)
-- [ ] Background (levels) (Ava)
-- [ ] Background (Roy)
-
-## Level Design
-- [ ] Tutorial for clone mechanics
-- [ ] Tutorial for boxes/buttons
-- [ ] Tutorial for levels
-- [ ] Tutorial for keys/locks
-- [ ] Additional levels
-
-## UI
-- [ ] Menu
-- [ ] Credits
-- [ ] Tutorial/Level Text
-- [ ] In-Level HUD (death counter, timer, etc)
+Cloning Machine
+Lead Developer: Jacob Sharp
+This script activates the clones and deactivates the machines.
