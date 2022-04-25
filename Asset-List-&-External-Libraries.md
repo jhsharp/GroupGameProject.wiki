@@ -6,17 +6,18 @@
 This is a list of all the assets, scripts, and external libraries used in the game.
 
 ## Scripts
-- [X] Button.cs
-- [X] Door.cs
-- [X] GameManager.cs
+- [X] Button.cs (Ava)
+- [X] Door.cs (Ava)
+- [X] GameManager.cs (Roy)
   - Reset counter
   - Level timer
   - Level transitions
   - Settings
-- [X] Collectible.cs
-- [X] Lever.cs
-- [X] PlayerController.cs
-- [X] TimeRecorder.cs
+- [X] CanvasManager.cs (Roy)
+- [X] Collectible.cs (Ava)
+- [X] Lever.cs (Ava)
+- [X] PlayerController.cs (Jacob)
+- [X] TimeRecorder.cs (Jacob)
 
 ## Art Assets
 - [X] StickMan WalkingV1.png
