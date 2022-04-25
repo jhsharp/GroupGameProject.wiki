@@ -30,7 +30,7 @@ This is a list of all the assets, scripts, and external libraries used in the ga
 - [X] comp1.mp3 (Audio used for the game's intro)
 
 ## UI
-- [ ] Menu
-- [ ] Credits
-- [ ] Tutorial/Level Text
-- [ ] In-Level HUD (death counter, timer, etc)
+- [X] Menu
+- [X] Credits
+- [X] Tutorial/Level Text
+- [X] In-Level HUD (death counter, timer, etc)
