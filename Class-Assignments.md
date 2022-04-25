@@ -21,7 +21,7 @@ Lead Developer: Roy Zhang
 
 This script deals with the resets.
 
-### Canvas Manager:
+### Canvas in Game:
 
 Lead Developer: Roy Zhang
 
