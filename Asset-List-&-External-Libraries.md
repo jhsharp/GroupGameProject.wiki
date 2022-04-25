@@ -14,7 +14,9 @@ This is a list of all the assets, scripts, and external libraries used in the ga
   - Level timer
   - Level transitions
   - Settings
-- [X] CanvasManager.cs (Roy)
+- [X] CanvasInGame.cs (Roy)
+- [X] StartCanvas.cs (Roy)
+- [X] EndCanvas.cs (Roy)
 - [X] Collectible.cs (Ava)
 - [X] Lever.cs (Ava)
 - [X] PlayerController.cs (Jacob)
