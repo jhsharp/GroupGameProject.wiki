@@ -8,7 +8,6 @@
 - [ ] Player movement
 - [ ] Record player actions
    - [ ] Discern between valid and invalid runs (use cloning machine vs death/timeout)
-- [ ] Box physics
 - [ ] Button mechanics
 - [ ] Lever mechanics
 - [ ] Key/door scripts
@@ -20,15 +19,10 @@
 
 ## Art Assets
 - [ ] Player (Ava)
-- [ ] Cloning machine
-- [ ] Boxes
-- [ ] Buttons (Ava)
-- [ ] Levers
+- [ ] Levers (Ava)
 - [ ] Keys (Ava)
-- [ ] Locks (Ava)
-- [ ] Walls
-- [ ] Background
-- [ ] Menu Art?
+- [ ] Background (Ava)
+- [ ] Menu Art? (Roy)
 
 ## Level Design
 - [ ] Tutorial for clone mechanics
