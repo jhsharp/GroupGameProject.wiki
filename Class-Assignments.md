@@ -27,6 +27,18 @@ Lead Developer: Roy Zhang
 
 This script gets info from the Game Manager to display for the viewer.
 
+### Start Canvas:
+
+Lead Developer: Roy Zhang
+
+This script gets info from the Game Manager to display for the start screen.
+
+### End Canvas:
+
+Lead Developer: Roy Zhang
+
+This script gets info from the Game Manager to display for the end screen.
+
 ### Goal:
 
 Lead Developer: Roy Zhang
