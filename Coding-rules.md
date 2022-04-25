@@ -35,3 +35,4 @@ This code is in C#, so the capitalization rules MUST be acceptable to the langua
 
 * Default Player color (hex) = D6E1F1
 * Player copy color (hex) = FFDB4E
+* All code should be well commented to allow easy understanding of custom functions
